@@ -1,10 +1,12 @@
-def menu(user):
-    match user:
-        case 1:
-            return
-        case 2:
-            return
-        case 3:
-            return
+def menu(opciones):
+    match opciones:
+        case "1":
+            print("Prubea")
+        case "2":
+            pass
+        case "3":
+            print("Gracias por usarnos")
+            return False
         case _:
             print("Ingrese una opcion valida")
+    return True

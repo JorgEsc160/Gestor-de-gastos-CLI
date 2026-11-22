@@ -1,10 +1,28 @@
+import json
 from funciones import *
 from utils import menu
 
-print("----------GESTOR DE GASTOS----------")
+def main():
 
-user = ""
+    print("----------GESTOR DE GASTOS----------")
+
+opcion = ""
+ingresos = {
+
+}
+gastos = {
+
+}
+
 
 while True:
-    user = input("Seleccione una opcion: ")
-    menu(user)
+    print("\n---MENU---")
+    print("1. Agregar Ingreso.")
+    print("2. Agregar Gasto.")
+    print("3. Salir.")
+    opcion = input("Ingrese una opcion: ")
+    if menu(opcion) == False:
+         break
+
+if __name__=='__main__':
+    main()   
