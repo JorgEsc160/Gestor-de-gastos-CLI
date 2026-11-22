@@ -16,6 +16,8 @@ def cargar_datos():
 def guardar_datos(datos):
     with open(ARCHIVO, "w") as f:
         json.dump(datos, f, indent=4)
+
+
 def agregar_ingreso(user):
     pass
 

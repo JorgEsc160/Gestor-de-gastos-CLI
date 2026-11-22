@@ -1,4 +1,4 @@
-def menu(opciones):
+def menu(opciones, datos):
     match opciones:
         case "1":
             print("Prubea")
