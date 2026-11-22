@@ -1,8 +1,8 @@
 __pycache__/
-    *.pyc
-    venv/
-    .venv/
-    .env
-    *.log
-    .idea/
-    .vscode/
+*.pyc
+venv/
+.venv/
+.env
+*.log
+.idea/
+.vscode/
