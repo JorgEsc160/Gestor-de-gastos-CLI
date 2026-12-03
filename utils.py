@@ -1,11 +1,18 @@
-def menu(opciones, datos):
+from storage import cargar, guardar
+from funciones import *
+
+def menu(opciones):
     match opciones:
         case "1":
-            print("Prubea")
+            agregar_ingreso()
         case "2":
-            pass
+            agregar_gasto()
         case "3":
-            print("Gracias por usarnos")
+            mostrar_ingresos()
+        case "4":
+            mostrar_gastos()
+        case "5":
+            print("Saliendo del programa...")
             return False
         case _:
             print("Ingrese una opcion valida")

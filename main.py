@@ -1,5 +1,6 @@
 from funciones import *
 from utils import menu
+from storage import cargar, guardar
 
 def main():
 
@@ -13,7 +14,9 @@ def main():
         print("\n---MENU---")
         print("1. Agregar Ingreso.")
         print("2. Agregar Gasto.")
-        print("3. Salir.")
+        print("3. Mostrar Ingresos.")
+        print("4. Mostrar Gastos.")
+        print("5. Salir.")
         opcion = input("Ingrese una opcion: ")
         if menu(opcion) == False:
             break

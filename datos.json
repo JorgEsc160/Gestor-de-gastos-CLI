@@ -1,0 +1,9 @@
+{
+    "ingresos": [
+        {
+            "monto": 1500000.0,
+            "categoria": "arriendo"
+        }
+    ],
+    "gastos": []
+}
