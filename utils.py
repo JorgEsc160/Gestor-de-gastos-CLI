@@ -1,5 +1,4 @@
-from storage import cargar, guardar
-from funciones import *
+from funciones import agregar_ingreso, agregar_gasto, mostrar_ingresos, mostrar_gastos
 
 def menu(opciones):
     match opciones:
