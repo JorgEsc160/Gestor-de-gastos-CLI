@@ -4,7 +4,7 @@ def conectar():
     return mysql.connector.connect(
         host="localhost",
         user="root",
-        password="tu_contraseña",
+        password="Chopper.2001",
         database="gestor_gastos"
     )
 
